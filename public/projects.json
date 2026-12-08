@@ -96,7 +96,7 @@
         {
           "title": "Unraid",
           "links": [
-            { "label": "Online", "url": "https://kashyyyk.heapyhop.com/" },
+            { "label": "Online", "url": "https://kashyyyk.tail872780.ts.net" },
             { "label": "Local", "url": "http://192.168.1.250/" }
           ],
           "logo": "unraid.svg"
@@ -104,7 +104,7 @@
         {
           "title": "Plex",
           "links": [
-            { "label": "Online", "url": "https://plex.heapyhop.com/" },
+            { "label": "Online", "url": "http://kashyyyk.tail872780.ts.net:32400" },
             { "label": "Local", "url": "http://192.168.1.250:32400/" }
           ],
           "logo": "plex.svg"
@@ -112,7 +112,7 @@
         {
           "title": "Transmission",
           "links": [
-            { "label": "Online", "url": "https://transmission.heapyhop.com/" },
+            { "label": "Online", "url": "http://kashyyyk.tail872780.ts.net:9091/" },
             { "label": "Local", "url": "http://192.168.1.250:9091/transmission/web/" }
           ],
           "logo": "transmission.svg"
